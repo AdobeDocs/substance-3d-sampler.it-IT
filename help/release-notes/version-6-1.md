@@ -2,9 +2,9 @@
 description: Consulta le note sulla versione per Substance 3D Sampler versione 6.1 per scoprire le nuove funzioni, i miglioramenti e i miglioramenti del flusso di lavoro.
 title: Versione 6.1
 hold: true
-source-git-commit: 99bb504f8dd5c485bf0d208a85cc3825d186c55f
+source-git-commit: c2edde227b7c2220f21c20e865f5d8291c3b7a62
 workflow-type: tm+mt
-source-wordcount: '1167'
+source-wordcount: '1406'
 ht-degree: 0%
 ---
 
@@ -40,9 +40,12 @@ Ulteriori informazioni [*qui*](https://www.adobe.com/go/substance-3d-sampler-6.1
 
 ## Aggiunto
 
+* &lbrack;vista 3D&rbrack; Aggiorna trame incorporate con versioni suddivise
 * &lbrack;Application&rbrack; Nuovo metodo di segnalazione dei requisiti hardware minimi
 * &lbrack;Captis&rbrack; Aggiungi un&#39;opzione per scegliere tra 4 e 8 angoli di polarizzazione
+* &lbrack;Captis&rbrack; Rileva dispositivi Captis disconnessi
 * &lbrack;Captis&rbrack; Nuova azione rapida Captis
+* &lbrack;Content&rbrack; Aggiornare la risorsa iniziale del ricamo e le risorse della trama
 * &lbrack;Esporta&rbrack; Segnala correttamente gli errori di esportazione all&#39;utente
 * &lbrack;Export&rbrack; Update Unreal Engine 4 export preset (rinominato Unreal Engine 5)
 * &lbrack;Performance&brack; La creazione delle risorse dal file è ora asincrona
@@ -58,19 +61,27 @@ Ulteriori informazioni [*qui*](https://www.adobe.com/go/substance-3d-sampler-6.1
 ## Fisso
 
 * &lbrack;vista 3D&rbrack; Correggi Offset UV e rotazione immediati, rimuovi scala normale per OpenPBR
+* &lbrack;vista 3D&rbrack; Correggi rendering viewport Hydra su Linux
 * &lbrack;vista 3D&rbrack; impedisce un arresto anomalo verificando che non si verifichi alcuna modifica dello stage durante l&#39;eliminazione della finestra della vista
 * &lbrack;vista 3D&rbrack; rimuove correttamente le informazioni sullo spostamento (height) quando si modifica la risorsa visualizzata
 * &lbrack;vista 3D&rbrack; Aggiorna correttamente il documento quando si elimina la trama
+* &lbrack;Analytics&rbrack; Impedisce arresti anomali se Analytics SDK non viene inizializzato
 * &lbrack;Application&rbrack; verificare che la superficie rimanga attiva durante l&#39;elaborazione delle informazioni di debug del filtro dinamico
 * &lbrack;Application&rbrack; Correggi arresto anomalo all&#39;uscita dalla scena
 * &lbrack;Application&rbrack; Correggere il potenziale arresto anomalo quando si elimina una risorsa durante la chiusura del servizio del database delle risorse
-* &lbrack;Application&rbrack; Rende sicuro il thread delle informazioni di debug della cache per impedire un arresto anomalo
+* &lbrack;Application&rbrack; Correggere la durata della risorsa di arresto di Eclair e del producer
+* &lbrack;Application&rbrack; Qt avanzato e percorsi di arresto dell&#39;applicazione
+* &lbrack;Application&rbrack; Migliora il rilevamento delle specifiche al di sotto dei valori minimi con margini di sicurezza per RAM e VRAM
+* &lbrack;Application&rbrack; Mantiene attivo il modulo di rendering batch durante il completamento delle richieste della cache in sospeso
+* &lbrack;Application&rbrack; Impedisci arresti anomali causati dall&#39;accesso simultaneo al framework Substance
 * &lbrack;Application&rbrack; Impedisci l&#39;accesso a un arresto anomalo verificando che il nodo non sia null prima di accedervi
 * &lbrack;Application&rbrack; Impedisce l&#39;arresto anomalo causato dall&#39;accesso al primo elemento di un vettore vuoto
 * &lbrack;Application&rbrack; Impedisci arresto anomalo in invalidateVisibleIfs
 * &lbrack;Application&rbrack; Impedisce la creazione di arresti anomali durante la chiusura del servizio di database
 * &lbrack;Application&rbrack; Impedisce condizioni di gara all&#39;uscita
+* &lbrack;Application&rbrack; Rende sicuro il thread delle informazioni di debug della cache per impedire un arresto anomalo
 * &lbrack;Assets&rbrack; Assicurarsi che le risorse siano correttamente protette dietro il blocco destro
+* &lbrack;Assets&rbrack; aggiorna i modelli di raccolta della struttura nel thread principale
 * &lbrack;Captis&rbrack; Bug con valore di intensità in modalità manuale
 * &lbrack;Captis&rbrack; Impedisce all&#39;utente di selezionare una zona più grande di quella consentita dal backend
 * &lbrack;Impostazioni canale&rbrack; doppia occorrenza di SpecularColor in ASM
@@ -96,9 +107,14 @@ Ulteriori informazioni [*qui*](https://www.adobe.com/go/substance-3d-sampler-6.1
 * &lbrack;Layers&rbrack; Arresto anomalo quando si appiattisce un timbro Clona /Clone sopra qualcosa
 * &lbrack;Layers&rbrack; L&#39;inserimento di un generatore direttamente sulla pila ora imposta correttamente le modifiche e il nome del nodo
 * &lbrack;Layers&rbrack; se si inserisce un generatore con Riempimento, la texture nel selettore viene visualizzata correttamente
+* &lbrack;Livelli&rbrack; Impedisce l&#39;arresto anomalo quando si modifica la destinazione di un riempimento durante il disegno
+* &lbrack;Layers&rbrack; Aggiorna il pannello delle proprietà quando si cambia materiale all’interno di un progetto
 * &lbrack;Localization&rbrack; Correggere la conformità del set di caratteri cinese a GB18030
+* &lbrack;Dimensioni fisiche&rbrack; Disattiva la scala fisica quando la dimensioni fisiche è disattivata
+* &lbrack;Dimensioni fisiche&rbrack; Mantieni modificabili le dimensioni della dimensioni fisiche e dell&#39;input durante il riempimento
 * &lbrack;Progetto&rbrack; Arresto anomalo durante il salvataggio dopo aver colorato su un timbro Clona /Clone
 * &blocca;Project&brack; verifica che i nomi della sessione e del progetto siano stati effettivamente salvati
+* &lbrack;Project&rbrack; mantieni il progetto contrassegnato come modificato quando si verificano modifiche durante un salvataggio
 * &lbrack;Project&rbrack; Impedisci arresto anomalo durante il salvataggio di una struttura
 * &lbrack;Project&rbrack; è tornato il ripristino di un progetto danneggiato dal database
 * &lbrack;Azioni rapide&rbrack; Visualizza il popup di selezione dell&#39;immagine quando non è presente alcuna immagine nella pila
@@ -109,10 +125,13 @@ Ulteriori informazioni [*qui*](https://www.adobe.com/go/substance-3d-sampler-6.1
 * &lbrack;Rendering&rbrack; Correggere combineNormalAndHeight per i materiali ASM
 * &lbrack;Rendering&rbrack; Correggere gli usi della texture visualizzabile con Vulkan
 * &lbrack;Rendering&rbrack; Contrassegna struttura danneggiata quando viene modificato l&#39;output di utilizzo univoco
+* &lbrack;Rendering&rbrack; mantiene i valori del materiale e le impostazioni di rendering quando si cambia trama
 * &lbrack;Rendering&rbrack; Utilizzare la struttura di riferimento corretta per calcolare i nodi della struttura ad albero da calcolare
+* &lbrack;Scripting&rbrack; Applica il parametro Affiancamento texture in render_scene
 * &lbrack;Scripting&rbrack; Non bloccarsi se si verifica un errore durante un’esportazione
 * &lbrack;Scripting&rbrack; Assicurarsi che import_images() restituisca il livello importato
 * &lbrack;Scripting&rbrack; L&#39;impostazione di un&#39;ottimizzazione immagine per un riferimento a una risorsa immagine non riesce
+* &lbrack;Scripting&rbrack; Mostra errori di script Python nel pannello Registri
 * &lbrack;Scripting&rbrack; get_filters() non restituisce filtri dinamici
 * &lbrack;Thumbnail&rbrack; Correggi potenziali arresti anomali durante la generazione della miniatura
 * &lbrack;Thumbnail&rbrack; Ricrea il generatore di miniature quando cambia il layout
@@ -123,7 +142,9 @@ Ulteriori informazioni [*qui*](https://www.adobe.com/go/substance-3d-sampler-6.1
 * &lbrack;UI&rbrack; Correggere i margini popup di esportazione
 * &lbrack;UI&rbrack; Correggi dimensione titolo sezione
 * &lbrack;UI&rbrack; Correggi il refuso in una stringa
+* &lbrack;UI&rbrack; Correggere lo spostamento dei pannelli nelle schermate secondarie di sinistra
 * &lbrack;UI&rbrack; la finestra di dialogo del file Linux ora utilizza il plug-in GTK
+* &lbrack;UI&rbrack; Impedisce il passaggio dei clic attraverso la funzione di accesso rapido
 * &lbrack;UI&rbrack; Impedisce l&#39;arresto anomalo durante la visualizzazione di un emoji
 * &lbrack;UI&rbrack; Rinomina i file .ssa come &#39;archivio Adobe Substance 3D Sampler&#39; (senza versione o beta)
 * &lbrack;UI&rbrack; Ripristina la decelerazione dello sfarfallio quando si utilizza il mouse
