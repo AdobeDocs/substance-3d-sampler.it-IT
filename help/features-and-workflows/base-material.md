@@ -1,16 +1,14 @@
 ---
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Scoprite come utilizzare il Materiale di base in Sampler, un ottimo punto di partenza per un editing efficiente dei materiali.
-title: Usa come bitmap
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 0f989901713dd30f8f936de2445caf5dc70a9225
+title: Materiale di base
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
-source-wordcount: '574'
+source-wordcount: '573'
 ht-degree: 4%
-
 ---
-
 
 # Materiale base
 

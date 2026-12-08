@@ -1,8 +1,7 @@
 ---
 description: Scoprite come utilizzare la modalità Prestazioni in Substance 3D Sampler per migliorare le prestazioni o anche eseguire Sampler su computer che non soddisfano i requisiti minimi di sistema.
 title: Modalità Prestazioni
-hold: true
-source-git-commit: ce1229a1dfc9f6c8871c524b54a0641bdde19ee7
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '326'
 ht-degree: 1%

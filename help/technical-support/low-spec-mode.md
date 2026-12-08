@@ -1,8 +1,8 @@
 ---
 title: Modalità a specifiche basse
 description: Informazioni sulla modalità a basse specifiche, attivata da Sampler quando l'hardware non soddisfa i requisiti minimi di sistema.
-hold: true
-source-git-commit: 59761aab02bff266047813f1714e3f53ddcb805c
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '222'
 ht-degree: 0%
@@ -28,7 +28,7 @@ Inoltre, la modalità con specifiche basse impedisce le esportazioni superiori a
 
 ![](../assets/low-spec-mode-export-message.png)
 
-*Questo messaggio viene visualizzato nella **finestra Esportazione**&#x200B;in **modalità con specifiche basse**&#x200B;per fornire informazioni aggiuntive.*
+*Questo messaggio viene visualizzato nella **finestra Esportazione**in **modalità con specifiche basse**per fornire informazioni aggiuntive.*
 
 ## Come capisco se è attivata la modalità a basse specifiche?
 
