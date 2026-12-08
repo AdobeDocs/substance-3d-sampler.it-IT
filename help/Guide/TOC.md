@@ -2,10 +2,11 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 9baddda65ee90de68988da12b39d7fae21280731
+flush-attempt: please work?
+source-git-commit: ed33c51f309bd924c182a5cb6b420b03c0f60f91
 workflow-type: tm+mt
-source-wordcount: '653'
-ht-degree: 15%
+source-wordcount: '623'
+ht-degree: 16%
 ---
 
 # Substance 3D Sampler {#using}
@@ -57,7 +58,7 @@ ht-degree: 15%
     + [Pannello dimensioni fisiche](/help/interface/panels/physical-size-panel.md)
     + [Pannello dei parametri esposti](/help/interface/panels/exposed-parameters-panel.md)
     + [Predefiniti di materiale](/help/interface/panels/material-presets.md)
-    + [Pannello Shader impostazioni](/help/interface/panels/shader-settings-panel.md)
+    + {hide-from-toc}[Pannello Shader impostazioni](/help/interface/panels/shader-settings-panel.md)
   + Strumenti e widget{#tools-and-widgets}
     + [Panoramica su strumenti e widget](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [Cursori](/help/interface/tools-and-widgets/sliders.md)
@@ -154,7 +155,7 @@ ht-degree: 15%
     + [Dust](/help/filters/wear-and-finish/dust.md)
     + [Erodi](/help/filters/wear-and-finish/erode.md)
     + [Finitura metallo](/help/filters/wear-and-finish/metal-finish.md)
-    + {hide-from-toc}[Finitura legno](/help/filters/wear-and-finish/wood-finish.md)
+    + [Finitura legno](/help/filters/wear-and-finish/wood-finish.md)
     + [Muschio](/help/filters/wear-and-finish/moss.md)
     + [Ossidato](/help/filters/wear-and-finish/oxidate.md)
     + [Vernice](/help/filters/wear-and-finish/paint.md)
@@ -176,9 +177,8 @@ ht-degree: 15%
   + [Usa come bitmap](/help/features-and-workflows/use-as-bitmap.md)
   + [Materiale standard Adobe](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
-  + [Usa come bitmap](/help/features-and-workflows/base-material.md)
-  + [Flussi di lavoro generativi](/help/features-and-workflows/generative-workflows.md)
-  + [Modalità Prestazioni](/help/features-and-workflows/performance-mode.md)
+  + [Materiale di base](/help/features-and-workflows/base-material.md)
+  + {hide-from-toc}[Flussi di lavoro generativi](/help/features-and-workflows/generative-workflows.md)
   + Materiali avanzati{#advanced-materials}
     + [Crea materiali avanzati](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
@@ -198,46 +198,37 @@ ht-degree: 15%
   + [Plug-in di Esportazione Tajima](/help/pipeline-and-integrations/tajima-exporter-plugin.md)
 + Supporto tecnico{#technical-support}
   + [Panoramica del supporto tecnico](/help/technical-support/technical-support.md)
-  + {hide-from-toc}[Modalità prestazioni](/help/technical-support/performance-mode.md)
-  + {hide-from-toc}[Modalità specifiche basse](/help/technical-support/low-spec-mode.md)
+  + [Modalità Prestazioni](/help/technical-support/performance-mode.md)
+  + [Modalità a specifiche basse](/help/technical-support/low-spec-mode.md)
   + {hide-from-toc}[Segnala un bug](/help/getting-started/report-a-bug.md)
   + [Esportazione del file di registro](/help/technical-support/exporting-the-log-file.md)
   + Configurazione{#configuration}
-    + [Panoramica sulla configurazione](/help/technical-support/configuration/configuration.md)
     + [Recupero del percorso di installazione](/help/technical-support/configuration/retrieving-the-installation-path.md)
     + [Verifica aggiornamenti](/help/technical-support/configuration/update-checker.md)
     + [Impostazioni driver NVIDIA](/help/technical-support/configuration/nvidia-driver-settings.md)
     + [Configurazione del capture 3D su Linux](/help/technical-support/configuration/3d-capture-set-up-on-linux.md)
-  + Problemi tecnici{#technical-issues}
-    + [Panoramica dei problemi tecnici](/help/technical-support/technical-issues/technical-issues.md)
   + Problemi relativi a dati o progetti{#data-or-project-issues}
-    + [Panoramica sui problemi relativi ai dati o ai progetti](/help/technical-support/technical-issues/data-or-project-issues/data-or-project-issues.md)
     + [Importare progetti Substance Alchemist in Substance 3D Sampler](/help/technical-support/technical-issues/data-or-project-issues/import-substance-alchemist-projects-in-substance-3d-sampler.md)
   + Problemi di filtro{#filter-issues}
-    + [Panoramica sui problemi dei filtri](/help/technical-support/technical-issues/filter-issues/filter-issues.md)
     + [Mancano immagine nel materiale e Delighter](/help/technical-support/technical-issues/filter-issues/image-to-material-and-delighter-are-missing.md)
     + [Artefatti visivi da immagine a materiale](/help/technical-support/technical-issues/filter-issues/image-to-material-visual-artefacts.md)
   + Problemi relativi all’interfaccia{#interface-issues}
-    + [Panoramica sui problemi dell’interfaccia](/help/technical-support/technical-issues/interface-issues/interface-issues.md)
     + [I font non vengono visualizzati correttamente](/help/technical-support/technical-issues/interface-issues/fonts-are-not-displayed-correctly.md)
     + [Interfaccia principale trasparente](/help/technical-support/technical-issues/interface-issues/main-interface-is-transparent.md)
   + Problemi di prestazioni{#performance-issues}
-    + [Panoramica sui problemi di prestazioni](/help/technical-support/technical-issues/performance-issues/performance-issues.md)
     + [L’apertura del selettore colore richiede molto tempo](/help/technical-support/technical-issues/performance-issues/color-picker-takes-long-time-to-open-the-first-time.md)
     + [L’interfaccia rallenta durante l’interazione con la Pila livelli o altri elementi](/help/technical-support/technical-issues/performance-issues/interface-lags-when-interacting-with-the-layer-stack-or-other-elements.md)
   + Problemi di stabilità{#stability-issues}
-    + [Panoramica sui problemi di stabilità](/help/technical-support/technical-issues/stability-issues/stability-issues.md)
     + [Arresto anomalo durante l&#39;esportazione di un materiale](/help/technical-support/technical-issues/stability-issues/crash-when-exporting-a-material.md)
     + [Arresto anomalo quando si utilizza Image to Material o Delighter](/help/technical-support/technical-issues/stability-issues/crash-when-using-the-image-to-material-or-delighter.md)
   + Problemi di avvio{#startup-issues}
-    + [Panoramica sui problemi di avvio](/help/technical-support/technical-issues/startup-issues/startup-issues.md)
     + [L&#39;applicazione non si avvia su Linux](/help/technical-support/technical-issues/startup-issues/application-doesn-t-start-on-linux.md)
     + [Arresto anomalo all’avvio - Versione precedente OBS](/help/technical-support/technical-issues/startup-issues/crash-at-start-up-old-obs-version.md)
 + Note sulla versione{#release-notes}
   + [Panoramica delle note sulla versione](/help/release-notes/release-notes.md)
   + [Tutte le modifiche](/help/release-notes/all-changes.md)
   + [Beta](/help/release-notes/beta-version.md)
-  + {hide-from-toc}[Versione 6.1](/help/release-notes/version-6-1.md)
+  + [Versione 6.1](/help/release-notes/version-6-1.md)
   + [Versione 6.0](/help/release-notes/version-6-0.md)
   + [Versione 5.1](/help/release-notes/version-5-1-substance-3d-sampler.md)
   + [Versione 5.0](/help/release-notes/version-5-0-substance-3d-sampler.md)
