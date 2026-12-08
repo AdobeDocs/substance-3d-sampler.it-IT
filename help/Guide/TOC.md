@@ -3,7 +3,7 @@ user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
 flush-attempt: please work?
-source-git-commit: ed33c51f309bd924c182a5cb6b420b03c0f60f91
+source-git-commit: 35da2f5756b0bb2ec01fb744ec328a15e12f19e1
 workflow-type: tm+mt
 source-wordcount: '623'
 ht-degree: 16%
@@ -114,7 +114,7 @@ ht-degree: 16%
     + [Generazione canali](/help/filters/tools/channels-generation.md)
     + [Interruttore canale](/help/filters/tools/channel-switch.md)
     + [Clona /Clone timbro](/help/filters/tools/clone-stamp.md)
-    + {hide-from-toc}[Riempimento in base al contenuto](/help/filters/tools/content-aware-fill.md)
+    + [Riempimento in base al contenuto](/help/filters/tools/content-aware-fill.md)
     + [Strumento taglierina](/help/filters/tools/crop-tool.md)
     + [Delight - Intelligenza artificiale](/help/filters/tools/delight-ai-powered.md)
     + [Height in AO](/help/filters/tools/height-to-ao.md)
@@ -128,7 +128,7 @@ ht-degree: 16%
     + [Prospettiva Trasforma](/help/filters/tools/perspective-correction.md)
     + [Affiancamento](/help/filters/tools/tiling.md)
     + [Trasforma](/help/filters/tools/transform.md)
-    + {hide-from-toc}[Alterazione Pittura](/help/filters/tools/paint-warp.md)
+    + [Pittura alterazione](/help/filters/tools/paint-warp.md)
     + [Ordito](/help/filters/tools/warp.md)
     + [Altera Trasforma](/help/filters/tools/warp-transform.md)
     + [Miglioramento](/help/filters/tools/upscale.md)
