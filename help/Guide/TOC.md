@@ -2,10 +2,10 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+source-git-commit: 9baddda65ee90de68988da12b39d7fae21280731
 workflow-type: tm+mt
-source-wordcount: '641'
-ht-degree: 14%
+source-wordcount: '653'
+ht-degree: 15%
 ---
 
 # Substance 3D Sampler {#using}
@@ -56,6 +56,8 @@ ht-degree: 14%
     + [Pannello Esporta](/help/interface/panels/share-panel.md)
     + [Pannello dimensioni fisiche](/help/interface/panels/physical-size-panel.md)
     + [Pannello dei parametri esposti](/help/interface/panels/exposed-parameters-panel.md)
+    + [Predefiniti di materiale](/help/interface/panels/material-presets.md)
+    + [Pannello Shader impostazioni](/help/interface/panels/shader-settings-panel.md)
   + Strumenti e widget{#tools-and-widgets}
     + [Panoramica su strumenti e widget](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [Cursori](/help/interface/tools-and-widgets/sliders.md)
@@ -150,7 +152,7 @@ ht-degree: 14%
     + [Terra](/help/filters/wear-and-finish/dirt.md)
     + [Gomme Eliminate](/help/filters/wear-and-finish/discarded-gums.md)
     + [Dust](/help/filters/wear-and-finish/dust.md)
-    + [Erode](/help/filters/wear-and-finish/erode.md)
+    + [Erodi](/help/filters/wear-and-finish/erode.md)
     + [Finitura metallo](/help/filters/wear-and-finish/metal-finish.md)
     + {hide-from-toc}[Finitura legno](/help/filters/wear-and-finish/wood-finish.md)
     + [Muschio](/help/filters/wear-and-finish/moss.md)
@@ -174,6 +176,9 @@ ht-degree: 14%
   + [Usa come bitmap](/help/features-and-workflows/use-as-bitmap.md)
   + [Materiale standard Adobe](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
+  + [Usa come bitmap](/help/features-and-workflows/base-material.md)
+  + [Flussi di lavoro generativi](/help/features-and-workflows/generative-workflows.md)
+  + [Modalità Prestazioni](/help/features-and-workflows/performance-mode.md)
   + Materiali avanzati{#advanced-materials}
     + [Crea materiali avanzati](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
