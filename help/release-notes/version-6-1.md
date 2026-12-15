@@ -2,9 +2,9 @@
 description: Consulta le note sulla versione per Substance 3D Sampler versione 6.1 per scoprire le nuove funzioni, i miglioramenti e i miglioramenti del flusso di lavoro.
 title: Versione 6.1
 hold: false
-source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
+source-git-commit: 5d4bac88a555a8d46d2480d1d835e116c28645f4
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1424'
 ht-degree: 0%
 ---
 
@@ -34,11 +34,20 @@ Ulteriori informazioni [*qui*](https://www.adobe.com/go/substance-3d-sampler-6.1
 
 ![](../assets/v6.1/6_1-Checked.png)
 
+## Note sulla versione V6.1.1
+
+*(Rilasciato il 15 dicembre 2026)*
+
+**Corretto:**
+
+* [vista 3D] Correggere le trame incorporate
+* [Applicazione] Correggere l&#39;esportazione sbsar
+
 ## Note sulla versione v6.1
 
 *(Rilasciato: 8 dicembre 2026)*
 
-## Aggiunto
+**Aggiunto**
 
 * &lbrack;vista 3D&rbrack; Aggiorna trame incorporate con versioni suddivise
 * &lbrack;Application&rbrack; Nuovo metodo di segnalazione dei requisiti hardware minimi
@@ -58,7 +67,7 @@ Ulteriori informazioni [*qui*](https://www.adobe.com/go/substance-3d-sampler-6.1
 * &lbrack;UI&rbrack; Scelte rapide della barra di navigazione sinistra per gli strumenti (equalizza, ritaglia, Affiancamento, Trasforma, ripara, colore, ...)
 * &lbrack;UI&rbrack; aggiorna qt-spectrum per ottenere le icone più recenti
 
-## Fisso
+**Risolto**
 
 * &lbrack;vista 3D&rbrack; Correggi Offset UV e rotazione immediati, rimuovi scala normale per OpenPBR
 * &lbrack;vista 3D&rbrack; Correggi rendering viewport Hydra su Linux
